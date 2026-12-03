@@ -1,0 +1,22 @@
+{
+    "python.testing.pytestArgs": [
+        "."
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true,
+    "python.analysis.diagnosticSeverityOverrides": {
+        "reportUnknownMemberType": "none",
+        "reportUnknownArgumentType": "none",
+        "reportUnknownVariableType": "none",
+        "reportCallIssue": "none",
+        "reportArgumentType": "none",
+        "reportRedeclaration": "none",
+        "reportOptionalIterable": "none",
+        "reportUnusedFunction": "none",
+        "reportUnknownLambdaType": "none",
+        "reportUnknownParameterType": "none",
+        "reportMissingParameterType": "none",
+        "reportUnnecessaryIsInstance": "none",
+        "reportUnnecessaryComparison": "none"
+    }
+}
